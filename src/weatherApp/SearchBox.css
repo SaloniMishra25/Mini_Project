@@ -1,0 +1,20 @@
+.SearchBox {
+  margin-bottom: 20px;
+}
+
+.errorMsg {
+  color: #ffeb3b;
+  background: rgba(255, 0, 0, 0.5);
+  padding: 6px;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.historyBox {
+  margin-top: 15px;
+  padding: 10px;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  color: white;
+  font-weight: 500;
+}

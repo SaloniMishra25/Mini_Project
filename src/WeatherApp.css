@@ -1,0 +1,31 @@
+.appContainer {
+  text-align: center;
+  min-height: 100vh;
+  padding: 25px;
+  transition: background 0.6s ease;
+}
+
+.appContainer.sunny {
+  background: url("https://images.unsplash.com/photo-1501973801540-537f08ccae7b") center/cover no-repeat;
+}
+
+.appContainer.rain {
+  background: url("https://images.unsplash.com/photo-1503376780353-7e6692767b70") center/cover no-repeat;
+}
+
+.appContainer.cloud {
+  background: url("https://images.unsplash.com/photo-1499346030926-9a72daac6c63") center/cover no-repeat;
+}
+
+.appContainer.snow {
+  background: url("https://images.unsplash.com/photo-1608889175123-d2fce382f9f9") center/cover no-repeat;
+}
+
+.appContainer.default {
+  background: url("https://images.unsplash.com/photo-1502082553048-f009c37129b9") center/cover no-repeat;
+}
+
+.mainHeading {
+  color: white;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.5);
+}
